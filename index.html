@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3d2e">
+<title>Arremata — Imóveis de Leilão</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🏠 Arremata</h1>
+  <p>Imóveis de leilão de bancos</p>
+  <small id="atualizado"></small>
+</header>
+<main id="app"></main>
+<nav id="tabs">
+  <button data-tab="atuais" class="ativo">Atuais</button>
+  <button data-tab="historico">Histórico</button>
+</nav>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('service-worker.js');
+</script>
+</body>
+</html>

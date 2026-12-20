@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f4f7f5;color:#17352b;padding-bottom:76px}
+header{background:#0b3d2e;color:#fff;padding:18px 16px 14px}header h1{margin:0;font-size:28px}header p{margin:2px 0;opacity:.9}header small{opacity:.75}
+main{padding:12px;max-width:720px;margin:auto}
+.controles{display:grid;gap:8px;margin-bottom:12px}
+input,select{font-size:17px;padding:13px;border:1px solid #c8d8d0;border-radius:12px;background:#fff;width:100%}
+.linha{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+h2.banco{background:#0b3d2e;color:#fff;padding:11px 14px;border-radius:12px;font-size:19px;margin:18px 0 10px}
+.card{background:#fff;border-radius:16px;overflow:hidden;margin-bottom:12px;box-shadow:0 1px 5px rgba(0,0,0,.08);cursor:pointer}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.semfoto{height:90px;display:flex;align-items:center;justify-content:center;background:#dcebe3;color:#0b3d2e;font-size:40px}
+.card .corpo{padding:13px 15px}.preco{font-size:25px;font-weight:800;color:#0b3d2e}
+.desconto{display:inline-block;background:#e2f4e8;color:#0b6b3a;font-weight:800;border-radius:999px;padding:4px 10px;margin-left:8px}
+.meta{color:#557064;margin-top:4px;line-height:1.45}
+button.acao{display:block;width:100%;background:#0b3d2e;color:#fff;border:0;border-radius:14px;padding:16px;font-size:18px;font-weight:700;text-align:center;text-decoration:none;margin:14px 0}
+.voltar{background:none;border:0;color:#0b3d2e;font-size:18px;font-weight:700;padding:8px 0}
+.detalhe img{width:100%;border-radius:16px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+td{padding:11px 13px;border-bottom:1px solid #e4eee8}td:first-child{color:#557064;width:42%}
+.aviso{background:#fff8e6;border:1px solid #ecd28a;border-radius:14px;padding:14px;line-height:1.5}
+.timeline{background:#fff;border-radius:14px;padding:6px 16px}.timeline div{padding:10px 0;border-bottom:1px solid #e4eee8}.timeline div:last-child{border:0}
+.filtros{display:flex;gap:8px;margin-bottom:12px}.filtros button{flex:1;padding:13px 4px;border-radius:999px;border:1px solid #0b3d2e;background:#fff;color:#0b3d2e;font-size:16px;font-weight:700}
+.filtros button.ativo{background:#0b3d2e;color:#fff}
+.hist{background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px;line-height:1.45}
+.hist b{color:#0b3d2e}.hist .saiu{color:#9a3b2e;font-weight:700}
+#tabs{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-top:1px solid #d8e5dd;padding-bottom:env(safe-area-inset-bottom)}
+#tabs button{border:0;background:#fff;padding:17px;font-size:18px;font-weight:700;color:#557064}
+#tabs button.ativo{color:#0b3d2e;box-shadow:inset 0 3px #0b3d2e}
